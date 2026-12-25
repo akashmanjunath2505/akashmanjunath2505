@@ -1,31 +1,35 @@
 # Akash Manjunath
 
 **Founder, [The Edge Company](https://edge.fadingeek.com)** · Bengaluru, India  
-Final-Year B.E. AI & ML, Jyothy Institute of Technology · `hello@edge.fadingeek.com`
+*Air-Gapped, Deterministic AI for Regulated Work.*
 
 ---
 
-### Air-Gapped, Deterministic AI for Regulated Work
+### What I'm Building
+Regulated enterprises—starting with Chartered Accountancy firms—cannot upload client financial ledgers, GST filings, or corporate governance documents to cloud APIs, nor can they tolerate hallucinated statutory math.
 
-I build standalone, zero-internet desktop AI systems for high-trust regulated industries—where client data cannot leave the office machine and arithmetic cannot hallucinate.
+At **The Edge Company**, I engineer standalone, zero-internet desktop workbenches built on a watchmaker architecture (**0.0% outbound telemetry**, runs cleanly with Wi-Fi physically off):
 
-#### Shipped Systems *(Private Production Repositories)*
+- **ForensicAudit v2.0.0 (Autonomous Statutory & Forensic CA Engine):**
+  - **All-in-One Offline Desktop Installer** with built-in on-device reasoning weights, universal drag-and-drop ingestion, and **Offline OCR** for scanned Indian PDFs.
+  - **Deterministic Statutory & Fraud Math Kernel:** 44 verified fraud rules (`R001–R044`), PBC Completeness Gate, Companies Act **Schedule III** (`₹0.00` tie-out), **Form 3CD** Tax Audit schedules, **4-Way GST Annual Reconciliation**, and **CARO 2020** automated clauses.
+  - **Autonomous Deep-Forensic Layer:** Bylaws & Contract-to-Ledger Cross-Examination, PDF Binary & Metadata Tampering Forensics, 7pt Footnote & Litigation Contradiction Hunter, Verified Red-Team Waiver Filtering, and **ICAI FAIS 340** Interrogation Playbooks.
+  - **Stage 5 Zero-Hallucination Citation Gate & Sign-Ready Audit Binder PDF:** Verifies 100% of rupee figures and voucher IDs before exporting a print-ready SA 700/705 Audit Binder PDF.
+  - **4GB–32GB+ Adaptive Thermal Governor:** 2k–4k micro-context slicing, 50–65% core caps, and 75°C thermal duty-cycling for safe overnight runs on standard office laptops.
+- **EdgeSourcer v2.0.0:** Standalone on-device candidate sourcing desktop product with offline voice-to-JD dictation and human-paced visible browser sourcing.
 
-- **ForensicAudit v1.3.0 (Autonomous Deep-Forensic Edition)** — Air-gapped forensic auditing workbench for Chartered Accountants & corporate audit teams:
-  - **44 Deterministic Audit Rules (`R001–R044`)** running inside a **Local Audit Vault** (Tally XML, GSTR-2B, Bank Statements, plus QuickBooks, Xero, SAP & NetSuite CSV/Excel mapping).
-  - **Governance & Bylaws-to-Ledger Cross-Examination** — extracts binding corporate clauses and deterministically audits 100% of vouchers with dual citations and an **Adversarial Red-Team** filter.
-  - **Document Integrity Engine & Footnote Contradiction Hunter** — binary PDF metadata/revision tampering forensics, corner-of-document contradiction detection, and automated **ICAI FAIS 340 Management Interrogation Playbooks**.
-  - **Adaptive Thermal Governor** — micro-context slicing (`2k–4k` tokens) and thermal duty-cycling (`75°C / 68°C`) for safe overnight runs on 4GB–32GB+ office laptops.
-  - **Verified Benchmarks:** `738,000+` rows stress-tested across 15 companies · `111k` rows in `~38s` · `5/5 (100%)` exact match (`0` false positives on clean controls) · `0.0%` outbound telemetry · offline hardware-bound cryptographic licensing (`license.edge`).
+### Verified Benchmarks
+- **`738,000+`** ledger & GST rows stress-tested across 15 diverse high-volume company audits
+- **`111,000`** rows verified deterministically in **`~38s`** inside our Local Audit Vault
+- **`100%`** exact issue match with **`0`** false positives on clean control benchmarks
+- **`0.0%`** outbound telemetry · Ed25519 node-locked offline licensing (`license.edge`)
 
-- **EdgeSourcer v2.0.0** — Standalone on-device candidate sourcing workbench with voice-to-JD dictation, human-paced visible browser sourcing, and verified Excel shortlist exports.
-
-#### Prior Systems & Open-Source Work
-- **KDE** core open-source contributor
-- Custom Linux desktop environment architecture, kernel configuration & systems-level middleware in C
-- **Spigot HMS AI** — applied AI systems engineering
+### Prior Systems Work
+- **KDE** open-source core contributor
+- Custom Linux desktop environment, compositor/kernel middleware & systems programming in C/Rust
+- **Spigot HMS AI** · Final-year B.E. AI & ML, Jyothy Institute of Technology, Bengaluru
 
 ---
 
-**Live Site & Offline Product Demo:** [https://edge.fadingeek.com](https://edge.fadingeek.com)  
-**Direct Contact:** [hello@edge.fadingeek.com](mailto:hello@edge.fadingeek.com)
+**Website:** https://edge.fadingeek.com  
+**Contact:** hello@edge.fadingeek.com
